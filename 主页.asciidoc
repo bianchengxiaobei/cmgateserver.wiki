@@ -4,4 +4,5 @@ cmgateserver
 ## 是个什么东西？
 
 cmgateserver是基于cmgo网络通信框架编写的游戏网关服务器，完全基于分布式架构来设计，内部采用的通信协议默认是tcp。还有一套GUI可以快速启动服务（注意：gui只能在win下运行）
+
 ![tupian](https://github.com/bianchengxiaobei/cmgateserver/blob/master/img/gateserverGUI.png)
